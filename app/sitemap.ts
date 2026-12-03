@@ -18,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/nosotros", 0.7),
     page("/contacto", 0.8),
     page("/blog", 0.7, "weekly"),
+    page("/blog/adr-vs-revpar-hotelero", 0.6),
+    page("/blog/como-establecer-precio-habitacion-hotel", 0.6),
     page("/blog/revenue-management-hotel", 0.6),
   ];
 }

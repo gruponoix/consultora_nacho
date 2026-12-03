@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import Lamp from "@/components/Lamp";
+// import Lamp from "@/components/Lamp"; // Sección del CEO desactivada (ver abajo)
 import ContentBlocks, { ClosingCta } from "@/components/ContentBlocks";
 import Rich from "@/components/Rich";
 import { NOSOTROS_BLOCKS, NOSOTROS_CLOSING, NOSOTROS_INTRO } from "@/lib/nosotros";
@@ -54,7 +54,9 @@ export default function NosotrosPage() {
         </section>
 
         <ContentBlocks blocks={NOSOTROS_BLOCKS} heading="Cómo trabajamos en Kietel" />
-        <Lamp />
+        {/* Sección del CEO desactivada hasta tener su foto. Para reactivarla,
+            descomenta esta línea y el import de Lamp de arriba. */}
+        {/* <Lamp /> */}
         <ClosingCta closing={NOSOTROS_CLOSING} />
       </main>
       <Footer />

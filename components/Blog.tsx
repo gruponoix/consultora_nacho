@@ -2,28 +2,31 @@ import Image from "next/image";
 import Link from "next/link";
 import { Arrow } from "./icons";
 import revenueImg from "@/public/images/blog-dashboard.jpg";
-import ventaImg from "@/public/images/blog-venta-directa.jpg";
-import operacionesImg from "@/public/images/blog-operaciones.jpg";
+import pricingImg from "@/public/images/blog-operaciones.jpg";
+import metricsImg from "@/public/images/blog-revenue.jpg";
 
+// Newest first. Each post needs its page under app/blog/<slug> and an entry in app/sitemap.ts.
 const POSTS = [
+  {
+    cat: "Revenue metrics",
+    img: metricsImg,
+    meta: "3 Dic 2026 · 10 min de lectura",
+    title: "ADR vs. RevPAR: qué son, cómo se calculan y qué nos dicen sobre tu hotel",
+    href: "/blog/adr-vs-revpar-hotelero",
+  },
+  {
+    cat: "Pricing hotelero",
+    img: pricingImg,
+    meta: "3 Dic 2026 · 11 min de lectura",
+    title: "¿Cómo establecer el precio de una habitación de hotel?",
+    href: "/blog/como-establecer-precio-habitacion-hotel",
+  },
   {
     cat: "Revenue Management",
     img: revenueImg,
     meta: "4 Nov 2026 · 10 min de lectura",
     title: "¿Qué es el Revenue Management y cómo puede aumentar la rentabilidad de tu hotel?",
     href: "/blog/revenue-management-hotel",
-  },
-  {
-    cat: "Venta directa",
-    img: ventaImg,
-    meta: "28 Abr 2026 · 5 min de lectura",
-    title: "Cómo reducir tu dependencia de las OTAs sin perder ocupación",
-  },
-  {
-    cat: "Operaciones",
-    img: operacionesImg,
-    meta: "10 Abr 2026 · 7 min de lectura",
-    title: "Externalizar o gestionar internamente: la guía definitiva",
   },
 ];
 

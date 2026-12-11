@@ -66,6 +66,7 @@ export default function ContactForm() {
         }),
       });
       if (!res.ok) throw new Error(String(res.status));
+      // Only after the server confirms the emails went out (res.ok), never on click.
       track("generate_lead", { form_name: "diagnostico", service: servicio });
       setSent(true);
     } catch {
